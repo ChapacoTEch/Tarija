@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChapacoTech - Audio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos/estilos.css">
+  
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ChapacoTech</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="audio.html">Audio</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="index.html#categorias">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ofertas.html">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section para Audio -->
+    <section class="hero">
+        <!-- Partículas animadas -->
+        <div class="particles" id="particles"></div>
+        
+        <!-- Dispositivos de audio animados -->
+        <div class="hero-audio">
+            <div class="hero-device hero-headphones" style="background-image: url('imagenes/jblhero.png');"></div>
+            <div class="hero-device hero-earbuds" style="background-image: url('imagenes/budshero.webp');"></div>
+            <div class="hero-device hero-speaker" style="background-image: url('imagenes/headphoneshero.webp');"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Audio Premium</h1>
+            <p>Sumérgete en una experiencia sonora excepcional</p>
+            <button class="btn btn-primary-custom" onclick="scrollToSection('productos')" style="background: #64b5f6; border: none; box-shadow: 0 5px 15px rgba(100, 181, 246, 0.4);">
+                Ver Catálogo <i class="bi bi-arrow-right"></i>
+            </button>
+        </div>
+        
+        <div class="wave"></div>
+    </section>
+    
+   <!-- Audio Section -->
+    <section id="productos" class="audio-section">
+        <!-- Partículas animadas para audio -->
+        <div class="audio-particles" id="audioParticles"></div>
+        
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos de Audio</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Best Seller</div>
+                        <div class="audio-image">
+                            <img src="imagenes/airpodspro2.png" alt="AirPods Pro">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">AirPods Pro (2ª Gen)</h3>
+                            <p class="audio-price">$249</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">Cancelación de Ruido</span>
+                                <span class="feature-tag">Spatial Audio</span>
+                                <span class="feature-tag">6h batería</span>
+                            </div>
+                            <p class="audio-description">Experimenta un sonido envolvente con cancelación activa de ruido y adaptación personalizada al oído.</p>
+                            <button class="btn btn-audio" onclick="addToCart('AirPods Pro (2ª Gen)', 249)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Premium</div>
+                        <div class="audio-image">
+                            <img src="imagenes/wh-1000ixw5.avif" alt="Sony WH-1000XM5">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Sony WH-1000XM5</h3>
+                            <p class="audio-price">$399</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">30h batería</span>
+                                <span class="feature-tag">Hi-Res Audio</span>
+                                <span class="feature-tag">Multipoint</span>
+                            </div>
+                            <p class="audio-description">Los mejores auriculares con cancelación de ruido del mercado, con calidad de audio profesional y comodidad excepcional.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Sony WH-1000XM5', 399)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Inalámbricos</div>
+                        <div class="audio-image">
+                            <img src="imagenes/jblflip6.jpg" alt="JBL Flip 6">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">JBL Flip 6</h3>
+                            <p class="audio-price">$129</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">IP67</span>
+                                <span class="feature-tag">12h batería</span>
+                                <span class="feature-tag">PartyBoost</span>
+                            </div>
+                            <p class="audio-description">Altavoz portátil resistente al agua con sonido potente y claridad excepcional para llevar la fiesta a todas partes.</p>
+                            <button class="btn btn-audio" onclick="addToCart('JBL Flip 6', 129)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Gaming</div>
+                        <div class="audio-image">
+                            <img src="imagenes/SteelSeries Arctis Nova Pro.webp" alt="SteelSeries Arctis Nova Pro">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">SteelSeries Arctis Nova Pro</h3>
+                            <p class="audio-price">$349</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">Hi-Fi</span>
+                                <span class="feature-tag">GameDAC</span>
+                                <span class="feature-tag">Hot-Swap</span>
+                            </div>
+                            <p class="audio-description">Auriculares gaming premium con audio de alta fidelidad, micrófono desmontable y base de carga elegante.</p>
+                            <button class="btn btn-audio" onclick="addToCart('SteelSeries Arctis Nova Pro', 349)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Deportivos</div>
+                        <div class="audio-image">
+                            <img src="imagenes/Beats Powerbeats Pro.webp" alt="Beats Powerbeats Pro">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Beats Powerbeats Pro</h3>
+                            <p class="audio-price">$249</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">9h batería</span>
+                                <span class="feature-tag">Resistente al sudor</span>
+                                <span class="feature-tag">Adjustable</span>
+                            </div>
+                            <p class="audio-description">Auriculares in-ear con gancho para oreja, perfectos para deportes con sonido potente y ajuste seguro.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Beats Powerbeats Pro', 249)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Profesional</div>
+                        <div class="audio-image">
+                            <img src="imagenes/Bose QuietComfort 45.png" alt="Bose QuietComfort 45">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Bose QuietComfort 45</h3>
+                            <p class="audio-price">$329</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">24h batería</span>
+                                <span class="feature-tag">Aware Mode</span>
+                                <span class="feature-tag">SimpleSync</span>
+                            </div>
+                            <p class="audio-description">Auriculares con cancelación de ruido de clase mundial y comodidad todo el día para viajes y trabajo.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Bose QuietComfort 45', 329)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Compacto</div>
+                        <div class="audio-image">
+                            <img src="imagenes/Bose Portable Speaker.png" alt="Bose Portable Speaker">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Bose Portable Speaker</h3>
+                            <p class="audio-price">$199</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">360° Sound</span>
+                                <span class="feature-tag">12h batería</span>
+                                <span class="feature-tag">IPX4</span>
+                            </div>
+                            <p class="audio-description">Altavoz portátil con sonido omnidireccional y mango integrado para llevarlo a todas partes.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Bose Portable Speaker', 199)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Económico</div>
+                        <div class="audio-image">
+                            <img src="imagenes/Anker Soundcore Life P3.jpg" alt="Anker Soundcore Life P3">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Anker Soundcore Life P3</h3>
+                            <p class="audio-price">$79</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">35h batería</span>
+                                <span class="feature-tag">LDAC</span>
+                                <span class="feature-tag">Wireless Charging</span>
+                            </div>
+                            <p class="audio-description">Auriculares inalámbricos con cancelación híbrida de ruido y audio de alta resolución a un precio increíble.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Anker Soundcore Life P3', 79)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="audio-card">
+                        <div class="audio-badge">Innovador</div>
+                        <div class="audio-image">
+                            <img src="imagenes/amazon.webp" alt="Amazon Echo Studio">
+                        </div>
+                        <div class="audio-info">
+                            <h3 class="audio-name">Amazon Echo Studio</h3>
+                            <p class="audio-price">$199</p>
+                            <div class="audio-features">
+                                <span class="feature-tag">3D Audio</span>
+                                <span class="feature-tag">Alexa</span>
+                                <span class="feature-tag">Smart Home</span>
+                            </div>
+                            <p class="audio-description">Altavoz inteligente con audio 3D envolvente y asistente de voz integrado para controlar tu hogar.</p>
+                            <button class="btn btn-audio" onclick="addToCart('Amazon Echo Studio', 199)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Carrito flotante -->
+    <div class="cart-float" onclick="showCart()">
+        <i class="bi bi-cart3 fs-4"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+    
+    <!-- Notificación -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="bi bi-check-lg"></i>
+        </div>
+        <div>
+            <strong>¡Producto agregado!</strong>
+            <p id="notificationText">Se ha añadido al carrito</p>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+  <!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 ChapacoTech. Todos los derechos reservados.</p>
+        <div class="mt-3" id="socialMediaContainer">
+            <a href="https://www.facebook.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="facebook">
+                <i class="bi bi-facebook fs-5"></i>
+            </a>
+            <a href="https://www.twitter.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="twitter">
+                <i class="bi bi-twitter fs-5"></i>
+            </a>
+            <a href="https://www.instagram.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="instagram">
+                <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.youtube.com/ChapacoTech" target="_blank" class="text-white social-icon" data-social="youtube">
+                <i class="bi bi-youtube fs-5"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Variables globales
+        // Recuperar carrito al cargar la página
+let cartItems = JSON.parse(sessionStorage.getItem('cartItems')) || [];
+let cartCount = cartItems.length;
+document.getElementById('cartCount').textContent = cartCount;
+        
+        // Crear partículas animadas
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 8 + 3;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 15 + 10;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Crear partículas para la sección de audio
+        function createAudioParticles() {
+            const particlesContainer = document.getElementById('audioParticles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('audio-particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 12 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 12 + 8;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Efecto scroll en navegación
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Efecto parallax en dispositivos
+            const scrolled = window.pageYOffset;
+            const heroHeadphones = document.querySelector('.hero-headphones');
+            const heroEarbuds = document.querySelector('.hero-earbuds');
+            const heroSpeaker = document.querySelector('.hero-speaker');
+            
+            if (heroHeadphones) {
+                heroHeadphones.style.transform = `translateX(0) rotate(${-5 + scrolled * 0.05}deg) scale(1)`;
+            }
+            
+            if (heroEarbuds) {
+                heroEarbuds.style.transform = `translateY(0) rotate(${10 - scrolled * 0.03}deg) scale(1)`;
+            }
+            
+            if (heroSpeaker) {
+                heroSpeaker.style.transform = `translateX(0) rotate(${-10 + scrolled * 0.04}deg) scale(1)`;
+            }
+            
+            // Efecto parallax en elementos
+            document.querySelectorAll('.parallax-element').forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+        
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observar elementos
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            createAudioParticles();
+            
+            const animatedElements = document.querySelectorAll('.section-title, .audio-card');
+            animatedElements.forEach(el => observer.observe(el));
+            
+            // Añadir clase parallax a elementos
+            document.querySelectorAll('.audio-image img').forEach(img => {
+                img.classList.add('parallax-element');
+                img.dataset.speed = '0.04';
+            });
+            
+            // Animación escalonada para las tarjetas de audio
+            const audioCards = document.querySelectorAll('.audio-card');
+            audioCards.forEach((card, index) => {
+                card.style.transitionDelay = `${index * 0.1}s`;
+            });
+        });
+        
+        // Función para agregar al carrito
+        function addToCart(productName, price) {
+            cartItems.push({ name: productName, price: price });
+            cartCount = cartItems.length;
+            document.getElementById('cartCount').textContent = cartCount;
+            sessionStorage.setItem('cartItems', JSON.stringify(cartItems));
+            // Mostrar notificación
+            showNotification(`${productName} agregado al carrito`);
+            
+            // Animación del carrito
+            const cartFloat = document.querySelector('.cart-float');
+            cartFloat.style.transform = 'scale(1.2) rotate(10deg)';
+            setTimeout(() => {
+                cartFloat.style.transform = 'scale(1) rotate(0deg)';
+            }, 300);
+        }
+        
+        // Mostrar notificación
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            const notificationText = document.getElementById('notificationText');
+            notificationText.textContent = message;
+            
+            notification.classList.add('show');
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Mostrar carrito (simulación)
+        function showCart() {
+            if (cartItems.length === 0) {
+                showNotification('Tu carrito está vacío');
+                return;
+            }
+            
+            let cartSummary = 'Carrito de compras:\n\n';
+            let total = 0;
+            cartItems.forEach(item => {
+                cartSummary += `${item.name} - $${item.price}\n`;
+                total += item.price;
+            });
+            cartSummary += `\nTotal: $${total}`;
+            
+            alert(cartSummary);
+        }
+        
+        // Scroll suave a sección
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        // Animación interactiva de dispositivos
+        document.querySelectorAll('.hero-device').forEach(device => {
+            device.addEventListener('mouseenter', function() {
+                this.style.transform += ' scale(1.05)';
+                this.style.filter = 'brightness(1.2) contrast(1.2)';
+            });
+            
+            device.addEventListener('mouseleave', function() {
+                this.style.transform = this.style.transform.replace(' scale(1.05)', '');
+                this.style.filter = 'brightness(1.1) contrast(1.1)';
+            });
+        });
+        
+        // Efecto de movimiento del mouse
+        document.addEventListener('mousemove', function(e) {
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            document.querySelectorAll('.hero-device').forEach((device, index) => {
+                const speed = (index + 1) * 0.5;
+                const x = (mouseX - 0.5) * speed;
+                const y = (mouseY - 0.5) * speed;
+                
+                device.style.transform += ` translate(${x}px, ${y}px)`;
+            });
+        });
+    </script>
+
+
+<script>
+    // Función específica para manejar los clics en redes sociales
+    document.addEventListener('DOMContentLoaded', function() {
+        // Obtener todos los iconos de redes sociales
+        const socialIcons = document.querySelectorAll('.social-icon');
+        
+        // Agregar evento de clic a cada icono
+        socialIcons.forEach(icon => {
+            icon.addEventListener('click', function(e) {
+                // Prevenir el comportamiento por defecto
+                e.preventDefault();
+                
+                // Obtener la URL del atributo href
+                const url = this.getAttribute('href');
+                
+                // Abrir la URL en una nueva pestaña
+                window.open(url, '_blank');
+                
+            });
+        });
+    });
+</script>
+</body>
+</html>

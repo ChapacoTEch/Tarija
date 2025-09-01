@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChapacoTech - Wearables</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos/estilos.css">
+
+   
+</head>
+
+
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ChapacoTech</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="wearables.html">Wearables</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="index.html#categorias">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ofertas.html">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section para Wearables -->
+    <section class="hero">
+        <!-- Partículas animadas -->
+        <div class="particles" id="particles"></div>
+        
+        <!-- Dispositivos wearables animados -->
+        <div class="hero-wearables">
+            <div class="hero-device hero-watch" style="background-image: url('imagenes/Wereableshero1.webp'); width: 550px; height: 330px; left: 5%; top: 15%;"></div>
+            <div class="hero-device hero-ring"  style="background-image: url('imagenes/wearebleshero2.webp'); width: 600px; height: 360px; left: 50%; top: 40%; transform: translateX(-50%);"></div>
+        
+        <div class="hero-content">
+            <h1>Wearables Inteligentes</h1>
+            <p>Tecnología que llevas contigo a todas partes</p>
+            <button class="btn btn-primary-custom" onclick="scrollToSection('productos')" style="background: #64b5f6; border: none; box-shadow: 0 5px 15px rgba(100, 181, 246, 0.4);">
+                Ver Catálogo <i class="bi bi-arrow-right"></i>
+            </button>
+        </div>
+        
+        <div class="wave"></div>
+    </section>
+    
+   <!-- Wearables Section -->
+    <section id="productos" class="wearables-section">
+        <!-- Partículas animadas para wearables -->
+        <div class="wearables-particles" id="wearablesParticles"></div>
+        
+        <div class="container">
+            <h2 class="section-title">Nuestros Wearables</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Best Seller</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/Apple Watch Series 9.jpg"Apple Watch Series 9">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Apple Watch Series 9</h3>
+                            <p class="wearable-price">$399</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">S9 Chip</span>
+                                <span class="feature-tag">18h batería</span>
+                                <span class="feature-tag">GPS</span>
+                            </div>
+                            <p class="wearable-description">El reloj inteligente más avanzado con pantalla siempre activa y sensores de salud de precisión.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Apple Watch Series 9', 399)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Premium</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/Samsung Galaxy Watch 6.webp" alt="Samsung Galaxy Watch 6">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Samsung Galaxy Watch 6</h3>
+                            <p class="wearable-price">$329</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">BioActive</span>
+                                <span class="feature-tag">Sleep Coaching</span>
+                                <span class="feature-tag">IP68</span>
+                            </div>
+                            <p class="wearable-description">Monitorea tu salud integral con sensores avanzados y batería de larga duración para todo el día.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Samsung Galaxy Watch 6', 329)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Deportivo</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/Garmin Fenix 7.jpg" alt="Garmin Fenix 7">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Garmin Fenix 7</h3>
+                            <p class="wearable-price">$699</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">Solar</span>
+                                <span class="feature-tag">22 días batería</span>
+                                <span class="feature-tag">Multideporte</span>
+                            </div>
+                            <p class="wearable-description">Reloj multisport premium con carga solar y mapeo topográfico para aventuras extremas.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Garmin Fenix 7', 699)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Fitness</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/fitbit.avif" alt="Fitbit Sense 2">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Fitbit Sense 2</h3>
+                            <p class="wearable-price">$299</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">ECG</span>
+                                <span class="feature-tag">EDA</span>
+                                <span class="feature-tag">6 días batería</span>
+                            </div>
+                            <p class="wearable-description">Monitorea tu estrés y salud con el reloj más completo para bienestar integral y gestión del estrés.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Fitbit Sense 2', 299)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Económico</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/xiaomimiband7.jpg" alt="Xiaomi Mi Band 7">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Xiaomi Mi Band 7</h3>
+                            <p class="wearable-price">$59</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">14 días batería</span>
+                                <span class="feature-tag">110 modos</span>
+                                <span class="feature-tag">5ATM</span>
+                            </div>
+                            <p class="wearable-description">La pulsera de actividad más popular con pantalla AMOLED y seguimiento deportivo completo.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Xiaomi Mi Band 7', 59)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Innovador</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/Oura Ring Gen 3.png" alt="Oura Ring">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Oura Ring Gen 3</h3>
+                            <p class="wearable-price">$449</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">7 días batería</span>
+                                <span class="feature-tag">Sleep Score</span>
+                                <span class="feature-tag">Waterproof</span>
+                            </div>
+                            <p class="wearable-description">Anillo inteligente que monitorea tu sueño, actividad y recuperación con precisión médica.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Oura Ring Gen 3', 449)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Moda</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/Fossil Gen 6.jpg" alt="Fossil Gen 6">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Fossil Gen 6</h3>
+                            <p class="wearable-price">$299</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">Wear OS</span>
+                                <span class="feature-tag">GPS</span>
+                                <span class="feature-tag">NFC</span>
+                            </div>
+                            <p class="wearable-description">Estilo y tecnología se fusionan en este reloj elegante con Google Assistant y pagos sin contacto.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Fossil Gen 6', 299)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Premium</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/ticwatch.webp" alt="TicWatch Pro 3">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">TicWatch Pro 3</h3>
+                            <p class="wearable-price">$349</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">Doble Pantalla</span>
+                                <span class="feature-tag">72 días batería</span>
+                                <span class="feature-tag">4G LTE</span>
+                            </div>
+                            <p class="wearable-description">Innovador sistema de doble pantalla con modo de ultra bajo consumo para semanas de autonomía.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('TicWatch Pro 3', 349)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wearable-card">
+                        <div class="wearable-badge">Salud</div>
+                        <div class="wearable-image">
+                            <img src="imagenes/WithingsScanWatch.webp" alt="Withings ScanWatch">
+                        </div>
+                        <div class="wearable-info">
+                            <h3 class="wearable-name">Withings ScanWatch</h3>
+                            <p class="wearable-price">$379</p>
+                            <div class="wearable-features">
+                                <span class="feature-tag">ECG</span>
+                                <span class="feature-tag">SpO2</span>
+                                <span class="feature-tag">30 días batería</span>
+                            </div>
+                            <p class="wearable-description">Reloj híbrido con funciones médicas certificadas que monitorea tu corazón y sueño profesionalmente.</p>
+                            <button class="btn btn-wearable" onclick="addToCart('Withings ScanWatch', 379)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito flotante -->
+    <div class="cart-float" onclick="showCart()">
+        <i class="bi bi-cart3 fs-4"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+    
+    <!-- Notificación -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="bi bi-check-lg"></i>
+        </div>
+        <div>
+            <strong>¡Producto agregado!</strong>
+            <p id="notificationText">Se ha añadido al carrito</p>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 ChapacoTech. Todos los derechos reservados.</p>
+        <div class="mt-3" id="socialMediaContainer">
+            <a href="https://www.facebook.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="facebook">
+                <i class="bi bi-facebook fs-5"></i>
+            </a>
+            <a href="https://www.twitter.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="twitter">
+                <i class="bi bi-twitter fs-5"></i>
+            </a>
+            <a href="https://www.instagram.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="instagram">
+                <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.youtube.com/ChapacoTech" target="_blank" class="text-white social-icon" data-social="youtube">
+                <i class="bi bi-youtube fs-5"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Variables globales
+        // Recuperar carrito al cargar la página
+let cartItems = JSON.parse(sessionStorage.getItem('cartItems')) || [];
+let cartCount = cartItems.length;
+document.getElementById('cartCount').textContent = cartCount;
+
+// Función para agregar al carrito
+function addToCart(productName, price) {
+    cartItems.push({ name: productName, price: price });
+    cartCount = cartItems.length;
+    document.getElementById('cartCount').textContent = cartCount;
+    sessionStorage.setItem('cartItems', JSON.stringify(cartItems));
+    // Mostrar notificación
+    showNotification(`${productName} agregado al carrito`);
+
+    // Animación del carrito
+    const cartFloat = document.querySelector('.cart-float');
+    cartFloat.style.transform = 'scale(1.2) rotate(10deg)';
+    setTimeout(() => {
+        cartFloat.style.transform = 'scale(1) rotate(0deg)';
+    }, 300);
+}
+
+        // Crear partículas animadas
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 8 + 3;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 15 + 10;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Crear partículas para la sección de wearables
+        function createWearablesParticles() {
+            const particlesContainer = document.getElementById('wearablesParticles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('wearable-particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 12 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 12 + 8;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Efecto scroll en navegación
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Efecto parallax en dispositivos
+            const scrolled = window.pageYOffset;
+            const heroWatch = document.querySelector('.hero-watch');
+            const heroBand = document.querySelector('.hero-band');
+            const heroRing = document.querySelector('.hero-ring');
+            
+            if (heroWatch) {
+                heroWatch.style.transform = `translateX(0) rotate(${-5 + scrolled * 0.05}deg) scale(1)`;
+            }
+            
+            if (heroBand) {
+                heroBand.style.transform = `translateY(0) rotate(${10 - scrolled * 0.03}deg) scale(1)`;
+            }
+            
+            if (heroRing) {
+                heroRing.style.transform = `translateX(0) rotate(${-10 + scrolled * 0.04}deg) scale(1)`;
+            }
+            
+            // Efecto parallax en elementos
+            document.querySelectorAll('.parallax-element').forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+        
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observar elementos
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            createWearablesParticles();
+            
+            const animatedElements = document.querySelectorAll('.section-title, .wearable-card');
+            animatedElements.forEach(el => observer.observe(el));
+            
+            // Añadir clase parallax a elementos
+            document.querySelectorAll('.wearable-image img').forEach(img => {
+                img.classList.add('parallax-element');
+                img.dataset.speed = '0.04';
+            });
+            
+            // Animación escalonada para las tarjetas de wearables
+            const wearableCards = document.querySelectorAll('.wearable-card');
+            wearableCards.forEach((card, index) => {
+                card.style.transitionDelay = `${index * 0.1}s`;
+            });
+        });
+        
+        // Mostrar notificación
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            const notificationText = document.getElementById('notificationText');
+            notificationText.textContent = message;
+            
+            notification.classList.add('show');
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Mostrar carrito (simulación)
+        function showCart() {
+            if (cartItems.length === 0) {
+                showNotification('Tu carrito está vacío');
+                return;
+            }
+            
+            let cartSummary = 'Carrito de compras:\n\n';
+            let total = 0;
+            cartItems.forEach(item => {
+                cartSummary += `${item.name} - $${item.price}\n`;
+                total += item.price;
+            });
+            cartSummary += `\nTotal: $${total}`;
+            
+            alert(cartSummary);
+        }
+        
+        // Scroll suave a sección
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        // Animación interactiva de dispositivos
+        document.querySelectorAll('.hero-device').forEach(device => {
+            device.addEventListener('mouseenter', function() {
+                this.style.transform += ' scale(1.05)';
+                this.style.filter = 'brightness(1.2) contrast(1.2)';
+            });
+            
+            device.addEventListener('mouseleave', function() {
+                this.style.transform = this.style.transform.replace(' scale(1.05)', '');
+                this.style.filter = 'brightness(1.1) contrast(1.1)';
+            });
+        });
+        
+        // Efecto de movimiento del mouse
+        document.addEventListener('mousemove', function(e) {
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            document.querySelectorAll('.hero-device').forEach((device, index) => {
+                const speed = (index + 1) * 0.5;
+                const x = (mouseX - 0.5) * speed;
+                const y = (mouseY - 0.5) * speed;
+                
+                device.style.transform += ` translate(${x}px, ${y}px)`;
+            });
+        });
+    </script>
+
+
+<script>
+    // Función específica para manejar los clics en redes sociales
+    document.addEventListener('DOMContentLoaded', function() {
+        // Obtener todos los iconos de redes sociales
+        const socialIcons = document.querySelectorAll('.social-icon');
+        
+        // Agregar evento de clic a cada icono
+        socialIcons.forEach(icon => {
+            icon.addEventListener('click', function(e) {
+                // Prevenir el comportamiento por defecto
+                e.preventDefault();
+                
+                // Obtener la URL del atributo href
+                const url = this.getAttribute('href');
+                
+                // Abrir la URL en una nueva pestaña
+                window.open(url, '_blank');
+                
+                // Mostrar una notificación
+            });
+        });
+    });
+</script>
+</body>
+</html>

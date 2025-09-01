@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChapacoTech - Celulares de Última Generación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <style>
+        /* Estilos específicos para las imágenes de los celulares */ 
+        .hero-phone-1 {
+            background-image: url('imagenes/celulares1.1.jpg');
+        }
+        .hero-phone-2 {
+            background-image: url('imagenes/celulares1.2.jpg');
+        }
+        .hero-phone-3 {
+            background-image: url('imagenes/celulares1.3.jpg');
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ChapacoTech</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="celulares.html">Celulares</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#categorias">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ofertas.html">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section para Celulares -->
+    <section class="hero">
+        <!-- Partículas animadas -->
+        <div class="particles" id="particles"></div>
+        
+        <!-- Celulares animados -->
+        <div class="hero-devices">
+            <div class="hero-device hero-phone hero-phone-1"></div>
+            <div class="hero-device hero-phone hero-phone-2"></div>
+            <div class="hero-device hero-phone hero-phone-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Celulares de Última Generación</h1>
+            <p>Descubre la innovación en la palma de tu mano</p>
+            <button class="btn btn-primary-custom" onclick="scrollToSection('productos')">
+                Ver Catálogo <i class="bi bi-arrow-right"></i>
+            </button>
+        </div>
+        
+        <div class="wave"></div>
+    </section>
+    
+    <!-- Filtros de Búsqueda -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="filter-card">
+                        <h3 class="filter-title">Marca</h3>
+                        <div class="filter-option">
+                            <input type="checkbox" id="apple" value="apple">
+                            <label for="apple">Apple</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="samsung" value="samsung">
+                            <label for="samsung">Samsung</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="google" value="google">
+                            <label for="google">Google</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="oneplus" value="oneplus">
+                            <label for="oneplus">OnePlus</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="xiaomi" value="xiaomi">
+                            <label for="xiaomi">Xiaomi</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="filter-card">
+                        <h3 class="filter-title">Sistema Operativo</h3>
+                        <div class="filter-option">
+                            <input type="checkbox" id="ios" value="ios">
+                            <label for="ios">iOS</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="android" value="android">
+                            <label for="android">Android</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="filter-card">
+                        <h3 class="filter-title">Almacenamiento</h3>
+                        <div class="filter-option">
+                            <input type="checkbox" id="128gb" value="128gb">
+                            <label for="128gb">128 GB</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="256gb" value="256gb">
+                            <label for="256gb">256 GB</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="512gb" value="512gb">
+                            <label for="512gb">512 GB</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="1tb" value="1tb">
+                            <label for="1tb">1 TB</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="filter-card">
+                        <h3 class="filter-title">Rango de Precio</h3>
+                        <div class="price-range">
+                            <input type="range" class="price-slider" min="0" max="2000" value="2000" id="priceRange">
+                            <div class="d-flex justify-content-between">
+                                <span>$0</span>
+                                <span id="priceValue">$2000</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary-custom w-100 mt-3" onclick="applyFilters()">Aplicar Filtros</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección de Celulares Mejorada -->
+    <section id="productos" class="products-section">
+        <!-- Partículas animadas para celulares -->
+        <div class="particles" id="productsParticles"></div>
+        
+        <div class="container">
+            <h2 class="section-title">Catálogo de Celulares</h2>
+            <div class="row" id="productsContainer">
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="apple" 
+                     data-so="ios" 
+                     data-almacenamiento="256gb,512gb,1tb" 
+                     data-precio="1299">
+                    <div class="product-card">
+                        <div class="product-badge">Nuevo</div>
+                        <div class="product-image">
+                            <img src="imagenes/celus1.png" alt="iPhone 15 Pro Max">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">iPhone 15 Pro Max</h3>
+                            <p class="product-price">$1,299</p>
+                            <div class="product-features">
+                                <span class="feature-tag">A17 Pro</span>
+                                <span class="feature-tag">Titanio</span>
+                                <span class="feature-tag">Cámara Pro</span>
+                            </div>
+                            <p class="product-description">El iPhone más avanzado con sistema de cámaras profesional y diseño de titanio.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('iPhone 15 Pro Max', 1299)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="samsung" 
+                     data-so="android" 
+                     data-almacenamiento="256gb,512gb,1tb" 
+                     data-precio="1199">
+                    <div class="product-card">
+                        <div class="product-badge">Oferta</div>
+                        <div class="product-image">
+                            <img src="imagenes/samsung24.webp" alt="Samsung Galaxy S24 Ultra">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Samsung Galaxy S24 Ultra</h3>
+                            <p class="product-price">$1,199</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Snapdragon 8 Gen 3</span>
+                                <span class="feature-tag">S Pen</span>
+                                <span class="feature-tag">200MP</span>
+                            </div>
+                            <p class="product-description">El flagship de Samsung con cámara de 200MP y S Pen integrado.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Samsung Galaxy S24 Ultra', 1199)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="google" 
+                     data-so="android" 
+                     data-almacenamiento="128gb,256gb,512gb" 
+                     data-precio="999">
+                    <div class="product-card">
+                        <div class="product-badge">Popular</div>
+                        <div class="product-image">
+                            <img src="imagenes/googlepixel8.webp" alt="Google Pixel 8 Pro">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Google Pixel 8 Pro</h3>
+                            <p class="product-price">$999</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Tensor G3</span>
+                                <span class="feature-tag">AI Avanzada</span>
+                                <span class="feature-tag">50MP</span>
+                            </div>
+                            <p class="product-description">La mejor experiencia Android con IA integrada y cámara excepcional.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Google Pixel 8 Pro', 999)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="asus" 
+                     data-so="android" 
+                     data-almacenamiento="256gb,512gb" 
+                     data-precio="1099">
+                    <div class="product-card">
+                        <div class="product-badge">Gamer</div>
+                        <div class="product-image">
+                            <img src="imagenes/AzusRog.png" alt="ASUS ROG Phone 7">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">ASUS ROG Phone 7</h3>
+                            <p class="product-price">$1,099</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Snapdragon 8 Gen 2</span>
+                                <span class="feature-tag">165Hz</span>
+                                <span class="feature-tag">Gaming</span>
+                            </div>
+                            <p class="product-description">El teléfono gaming definitivo con pantalla de 165Hz y sistema de refrigeración avanzado.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('ASUS ROG Phone 7', 1099)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="samsung" 
+                     data-so="android" 
+                     data-almacenamiento="512gb,1tb" 
+                     data-precio="1799">
+                    <div class="product-card">
+                        <div class="product-badge">Plegable</div>
+                        <div class="product-image">
+                            <img src="imagenes/zfold5.png" alt="Samsung Galaxy Z Fold 5">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Samsung Galaxy Z Fold 5</h3>
+                            <p class="product-price">$1,799</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Pantalla Plegable</span>
+                                <span class="feature-tag">Multitarea</span>
+                                <span class="feature-tag">S Pen</span>
+                            </div>
+                            <p class="product-description">La innovación en tus manos con pantalla plegable y experiencia multitarea sin igual.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Samsung Galaxy Z Fold 5', 1799)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="oneplus" 
+                     data-so="android" 
+                     data-almacenamiento="256gb,512gb" 
+                     data-precio="899">
+                    <div class="product-card">
+                        <div class="product-badge">Premium</div>
+                        <div class="product-image">
+                            <img src="imagenes/oneplus11.png" alt="OnePlus 11">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">OnePlus 11</h3>
+                            <p class="product-price">$899</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Snapdragon 8 Gen 2</span>
+                                <span class="feature-tag">100W Carga</span>
+                                <span class="feature-tag">Hasselblad</span>
+                            </div>
+                            <p class="product-description">Potencia y elegancia con carga ultrarrápida y cámaras certificadas por Hasselblad.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('OnePlus 11', 899)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="xiaomi" 
+                     data-so="android" 
+                     data-almacenamiento="128gb,256gb" 
+                     data-precio="299">
+                    <div class="product-card">
+                        <div class="product-badge">Económico</div>
+                        <div class="product-image">
+                            <img src="imagenes/redmi-note-12.png" alt="Xiaomi Redmi Note 12">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Xiaomi Redmi Note 12</h3>
+                            <p class="product-price">$299</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Snapdragon 4 Gen 1</span>
+                                <span class="feature-tag">48MP</span>
+                                <span class="feature-tag">5000mAh</span>
+                            </div>
+                            <p class="product-description">Excelente relación calidad-precio con batería de larga duración y cámara versátil.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Xiaomi Redmi Note 12', 299)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="vivo" 
+                     data-so="android" 
+                     data-almacenamiento="256gb,512gb" 
+                     data-precio="899">
+                    <div class="product-card">
+                        <div class="product-badge">Fotografía</div>
+                        <div class="product-image">
+                            <img src="imagenes/vivo90.png" alt="Vivo X90 Pro">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Vivo X90 Pro</h3>
+                            <p class="product-price">$899</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Dimensity 9200</span>
+                                <span class="feature-tag">Zeiss</span>
+                                <span class="feature-tag">50MP</span>
+                            </div>
+                            <p class="product-description">Potencia y elegancia con carga ultrarrápida y cámaras certificadas por Hasselblad.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Vivo X90 Pro', 899)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 product-item" 
+                     data-marca="motorola" 
+                     data-so="android" 
+                     data-almacenamiento="256gb,512gb" 
+                     data-precio="999">
+                    <div class="product-card">
+                        <div class="product-badge">Innovador</div>
+                        <div class="product-image">
+                            <img src="imagenes/Motorazer40.webp" alt="Motorola Razr 40">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Motorola Razr 40</h3>
+                            <p class="product-price">$999</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Snapdragon 7 Gen 1</span>
+                                <span class="feature-tag">Pantalla Plegable</span>
+                                <span class="feature-tag">Diseño Retro</span>
+                            </div>
+                            <p class="product-description">El icónico diseño plegable de Motorola con tecnología moderna y pantallas externa e interna.</p>
+                            <button class="btn btn-primary-custom" onclick="addToCart('Motorola Razr 40', 999)">
+                                <i class="bi bi-cart-plus"></i> Agregar al carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mensaje cuando no hay resultados -->
+            <div id="noResults" class="text-center py-5" style="display: none;">
+                <i class="bi bi-search fs-1 text-muted"></i>
+                <h3 class="mt-3">No se encontraron productos</h3>
+                <p class="text-muted">Intenta con otros filtros o restablece la búsqueda.</p>
+                <button class="btn btn-primary-custom mt-3" onclick="resetFilters()">Restablecer Filtros</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Carrito flotante -->
+    <div class="cart-float" onclick="showCart()">
+        <i class="bi bi-cart3 fs-4"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+    
+    <!-- Notificación -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="bi bi-check-lg"></i>
+        </div>
+        <div>
+            <strong>¡Producto agregado!</strong>
+            <p id="notificationText">Se ha añadido al carrito</p>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 ChapacoTech. Todos los derechos reservados.</p>
+        <div class="mt-3" id="socialMediaContainer">
+            <a href="https://www.facebook.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="facebook">
+                <i class="bi bi-facebook fs-5"></i>
+            </a>
+            <a href="https://www.twitter.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="twitter">
+                <i class="bi bi-twitter fs-5"></i>
+            </a>
+            <a href="https://www.instagram.com/ChapacoTech" target="_blank" class="text-white me-3 social-icon" data-social="instagram">
+                <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.youtube.com/ChapacoTech" target="_blank" class="text-white social-icon" data-social="youtube">
+                <i class="bi bi-youtube fs-5"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Variables globales
+        let cartItems = JSON.parse(sessionStorage.getItem('cartItems')) || [];
+        let cartCount = cartItems.length;
+        document.getElementById('cartCount').textContent = cartCount;
+        
+        // Crear partículas animadas
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 8 + 3;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 15 + 10;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Crear partículas para la sección de productos
+        function createProductsParticles() {
+            const particlesContainer = document.getElementById('productsParticles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 12 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición inicial aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Duración de la animación aleatoria
+                const duration = Math.random() * 12 + 8;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Retraso aleatorio
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        // Función para inicializar la visualización de productos
+        function initializeProducts() {
+            document.querySelectorAll('.product-item').forEach(product => {
+                product.style.display = '';
+            });
+            document.getElementById('noResults').style.display = 'none';
+        }
+        
+        // Efecto scroll en navegación
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Efecto parallax en dispositivos
+            const scrolled = window.pageYOffset;
+            const heroPhone1 = document.querySelector('.hero-phone-1');
+            const heroPhone2 = document.querySelector('.hero-phone-2');
+            const heroPhone3 = document.querySelector('.hero-phone-3');
+            
+            if (heroPhone1) {
+                heroPhone1.style.transform = `translateX(0) rotate(${-5 + scrolled * 0.05}deg) scale(1)`;
+            }
+            
+            if (heroPhone2) {
+                heroPhone2.style.transform = `translateY(0) rotate(${10 - scrolled * 0.03}deg) scale(1)`;
+            }
+            
+            if (heroPhone3) {
+                heroPhone3.style.transform = `translateX(0) rotate(${-10 + scrolled * 0.04}deg) scale(1)`;
+            }
+            
+            // Efecto parallax en elementos
+            document.querySelectorAll('.parallax-element').forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+        
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observar elementos
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            createProductsParticles();
+            
+            // Inicializar productos (mostrar todos)
+            initializeProducts();
+            
+            const animatedElements = document.querySelectorAll('.section-title, .product-card, .filter-card');
+            animatedElements.forEach(el => observer.observe(el));
+            
+            // Añadir clase parallax a elementos
+            document.querySelectorAll('.product-image img').forEach(img => {
+                img.classList.add('parallax-element');
+                img.dataset.speed = '0.04';
+            });
+            
+            // Animación escalonada para las tarjetas de productos
+            const productCards = document.querySelectorAll('.product-card');
+            productCards.forEach((card, index) => {
+                card.style.transitionDelay = `${index * 0.1}s`;
+            });
+            
+            // Actualizar valor del slider de precio
+            const priceRange = document.getElementById('priceRange');
+            const priceValue = document.getElementById('priceValue');
+            
+            priceRange.addEventListener('input', function() {
+                priceValue.textContent = `$${this.value}`;
+            });
+        });
+        
+        // Función para agregar al carrito
+        function addToCart(productName, price) {
+            cartItems.push({ name: productName, price: price });
+            cartCount = cartItems.length;
+            document.getElementById('cartCount').textContent = cartCount;
+            sessionStorage.setItem('cartItems', JSON.stringify(cartItems));
+            // Mostrar notificación
+            showNotification(`${productName} agregado al carrito`);
+            
+            // Animación del carrito
+            const cartFloat = document.querySelector('.cart-float');
+            cartFloat.style.transform = 'scale(1.2) rotate(10deg)';
+            setTimeout(() => {
+                cartFloat.style.transform = 'scale(1) rotate(0deg)';
+            }, 300);
+        }
+        
+        // Mostrar notificación
+        function showNotification(message) {
+            const notification = document.getElementById('notification');
+            const notificationText = document.getElementById('notificationText');
+            notificationText.textContent = message;
+            
+            notification.classList.add('show');
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Mostrar carrito (simulación)
+        function showCart() {
+            if (cartItems.length === 0) {
+                showNotification('Tu carrito está vacío');
+                return;
+            }
+            
+            let cartSummary = 'Carrito de compras:\n\n';
+            let total = 0;
+            cartItems.forEach(item => {
+                cartSummary += `${item.name} - $${item.price}\n`;
+                total += item.price;
+            });
+            cartSummary += `\nTotal: $${total}`;
+            
+            alert(cartSummary);
+        }
+        
+        // Scroll suave a sección
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        // Animación interactiva de dispositivos
+        document.querySelectorAll('.hero-phone').forEach(phone => {
+            phone.addEventListener('mouseenter', function() {
+                this.style.transform += ' scale(1.05)';
+                this.style.filter = 'brightness(1.2) contrast(1.2)';
+            });
+            
+            phone.addEventListener('mouseleave', function() {
+                this.style.transform = this.style.transform.replace(' scale(1.05)', '');
+                this.style.filter = 'brightness(1.1) contrast(1.1)';
+            });
+        });
+        
+        // Efecto de movimiento del mouse
+        document.addEventListener('mousemove', function(e) {
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            document.querySelectorAll('.hero-phone').forEach((phone, index) => {
+                const speed = (index + 1) * 0.5;
+                const x = (mouseX - 0.5) * speed;
+                const y = (mouseY - 0.5) * speed;
+                
+                phone.style.transform += ` translate(${x}px, ${y}px)`;
+            });
+        });
+        
+        // Función para aplicar filtros
+        function applyFilters() {
+            // Obtener todos los productos
+            const products = document.querySelectorAll('.product-item');
+            const noResults = document.getElementById('noResults');
+            let visibleProducts = 0;
+            
+            // Obtener los filtros seleccionados
+            const selectedBrands = getSelectedFilters('marca');
+            const selectedOS = getSelectedFilters('so');
+            const selectedStorage = getSelectedFilters('almacenamiento');
+            const maxPrice = document.getElementById('priceRange').value;
+            
+            // Recorrer cada producto para verificar si coincide con los filtros
+            products.forEach(product => {
+                let showProduct = true;
+                
+                // Verificar marca
+                if (selectedBrands.length > 0) {
+                    const productBrand = product.dataset.marca;
+                    if (!selectedBrands.includes(productBrand)) {
+                        showProduct = false;
+                    }
+                }
+                
+                // Verificar sistema operativo
+                if (selectedOS.length > 0 && showProduct) {
+                    const productOS = product.dataset.so;
+                    if (!selectedOS.includes(productOS)) {
+                        showProduct = false;
+                    }
+                }
+                
+                // Verificar almacenamiento
+                if (selectedStorage.length > 0 && showProduct) {
+                    const productStorage = product.dataset.almacenamiento.split(',');
+                    const hasMatchingStorage = selectedStorage.some(storage => 
+                        productStorage.includes(storage)
+                    );
+                    if (!hasMatchingStorage) {
+                        showProduct = false;
+                    }
+                }
+                
+                // Verificar precio
+                if (showProduct) {
+                    const productPrice = parseInt(product.dataset.precio);
+                    if (productPrice > parseInt(maxPrice)) {
+                        showProduct = false;
+                    }
+                }
+                
+                // Mostrar u ocultar el producto
+                if (showProduct) {
+                    product.style.display = '';
+                    visibleProducts++;
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+            
+            // Mostrar u ocultar el mensaje de no resultados
+            if (visibleProducts === 0) {
+                noResults.style.display = 'block';
+            } else {
+                noResults.style.display = 'none';
+            }
+            
+            // Notificar al usuario
+            if (visibleProducts > 0) {
+                showNotification(`Mostrando ${visibleProducts} productos que coinciden con tus filtros`);
+            } else {
+                showNotification('No se encontraron productos con los filtros seleccionados');
+            }
+        }
+        
+        // Función para obtener los filtros seleccionados
+        function getSelectedFilters(filterType) {
+            const filters = [];
+            
+            if (filterType === 'marca') {
+                if (document.getElementById('apple').checked) filters.push('apple');
+                if (document.getElementById('samsung').checked) filters.push('samsung');
+                if (document.getElementById('google').checked) filters.push('google');
+                if (document.getElementById('oneplus').checked) filters.push('oneplus');
+                if (document.getElementById('xiaomi').checked) filters.push('xiaomi');
+            } else if (filterType === 'so') {
+                if (document.getElementById('ios').checked) filters.push('ios');
+                if (document.getElementById('android').checked) filters.push('android');
+            } else if (filterType === 'almacenamiento') {
+                if (document.getElementById('128gb').checked) filters.push('128gb');
+                if (document.getElementById('256gb').checked) filters.push('256gb');
+                if (document.getElementById('512gb').checked) filters.push('512gb');
+                if (document.getElementById('1tb').checked) filters.push('1tb');
+            }
+            
+            return filters;
+        }
+        
+        // Función para restablecer los filtros
+        function resetFilters() {
+            // Desmarcar todos los checkboxes
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.checked = false;
+            });
+            
+            // Restablecer el slider de precio
+            document.getElementById('priceRange').value = 2000;
+            document.getElementById('priceValue').textContent = '$2000';
+            
+            // Mostrar todos los productos
+            initializeProducts();
+            
+            // Notificar al usuario
+            showNotification('Filtros restablecidos');
+        }
+    </script>
+
+
+<script>
+    // Función específica para manejar los clics en redes sociales
+    document.addEventListener('DOMContentLoaded', function() {
+        // Obtener todos los iconos de redes sociales
+        const socialIcons = document.querySelectorAll('.social-icon');
+        
+        // Agregar evento de clic a cada icono
+        socialIcons.forEach(icon => {
+            icon.addEventListener('click', function(e) {
+                // Prevenir el comportamiento por defecto
+                e.preventDefault();
+                
+                // Obtener la URL del atributo href
+                const url = this.getAttribute('href');
+                
+                // Abrir la URL en una nueva pestaña
+                window.open(url, '_blank');
+                
+                // Mostrar una notificación
+            });
+        });
+    });
+</script>
+</body>
+</html>
